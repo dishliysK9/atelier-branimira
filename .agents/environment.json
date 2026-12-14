@@ -1,0 +1,3 @@
+{
+  "install": "echo 'Using preinstalled toolchain (no project dependencies configured yet).'"
+}
